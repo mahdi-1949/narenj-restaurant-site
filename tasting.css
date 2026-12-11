@@ -1,0 +1,42 @@
+.tasting {
+  --accent: #ffce75;
+  position: relative; isolation: isolate; overflow: hidden;
+  color: #fff3da; background: #211b13; margin-top: 76px;
+  min-height: min(840px, 85svh); display: grid;
+}
+.tasting[data-flavour="pomegranate"] { --accent: #ffadb0; }
+.tasting[data-flavour="embers"] { --accent: #ffae72; }
+.tasting-scene { position: absolute; inset: 0; z-index: -2; }
+.tasting-scene img {
+  position: absolute; inset: 0 auto 0 0; width: 76%; height: 100%; object-fit: cover;
+  opacity: 0; transform: scale(1.055); transition: opacity .65s, transform 1.1s ease-out;
+}
+.tasting-scene .selected { opacity: 1; transform: scale(1); }
+.tasting-scene::after {
+  content: ""; position: absolute; inset: 0;
+  background: linear-gradient(270deg,#211b13 12%,#211b13f5 28%,#211b13ab 46%,transparent 70%), linear-gradient(0deg,#18140fe8,transparent 30%);
+}
+.tasting-layout { width: min(89%,1500px); margin: auto; padding: 5vh 0 30px; }
+.kitchen-label { display: flex; align-items: center; gap: 12px; font-size: 15px; color: var(--accent); }
+.kitchen-label::before { content: ''; width: 40px; height: 1px; background: currentColor; }
+.tasting h1 { font-size: clamp(56px,6.6vw,112px); font-weight: 850; line-height: 1.48; letter-spacing: -.055em; margin: 12px 0; }
+.tasting h1 em { font-style: normal; color: var(--accent); transition: color .45s; }
+.tasting-notes h2 { font-size: 22px; }.tasting-notes p { max-width: 34ch; font-size: 16px; color: #e2d6c3; }
+.tasting-link { display: inline-flex; gap: 30px; align-items: center; padding: 10px 0; margin-top: 8px; border-bottom: 1px solid var(--accent); }
+.dish-picker { display: flex; gap: 8px; margin-top: 34px; }
+.dish-picker button { cursor: pointer; display: flex; gap: 10px; align-items: center; background: #211c16df; color: #fbedd9; border: 1px solid #fff3; border-radius: 40px; padding: 5px 6px 5px 18px; transition: background .25s, color .25s; }
+.dish-picker img { width: 35px; height: 35px; object-fit: cover; border-radius: 50%; }
+.dish-picker [aria-pressed=true] { background: var(--accent); color: #211b13; border-color: transparent; }
+@media(max-width:700px) {
+  .tasting { margin-top: 77px; min-height: 650px; }
+  .tasting-layout { margin: auto auto 0; padding: 215px 0 22px; }
+  .tasting-scene img { width: 100%; height: 55%; }
+  .tasting-scene::after { background: linear-gradient(0deg,#211b13 40%,#211b13fa 48%,#211b1366 64%,transparent 79%); }
+  .tasting h1 { font-size: clamp(42px,10.8vw,65px); margin: 8px 0; }
+  .tasting h1 br { display: none; }
+  .tasting h1 br::after { content: ' '; }
+  .tasting-notes p { font-size: 15px; }
+  .dish-picker { margin-top: 21px; gap: 6px; }
+  .dish-picker button { font-size: 14px; padding-left: 12px; }
+}
+@media(prefers-reduced-motion:reduce) { .tasting * { transition: none; } }

@@ -22,14 +22,30 @@
   <script src="site-config.js?v=1" defer></script>
   <script src="home.js?v=2" defer></script>
   <script src="inner.js?v=1" defer></script>
-<link rel="stylesheet" href="atelier.css?v=2"><script src="atelier.js?v=1" defer></script></head>
+<link rel="stylesheet" href="atelier.css?v=2"><script src="atelier.js?v=1" defer></script><link rel="stylesheet" href="tasting.css"><script defer src="tasting.js"></script></head>
 <body>
   <a class="skip-link" href="#main">رفتن به محتوای اصلی</a>
   <div class="reading-progress" aria-hidden="true"></div>
   <header class="atelier-header" id="site-header"><a class="atelier-brand" href="index.html"><img src="assets/favicon.svg" alt="" width="40" height="40"><span>نارنج<small>سفره ایرانی، نگاهی تازه</small></span></a><nav class="atelier-nav" aria-label="ناوبری اصلی"><a href="index.html">خانه</a><button type="button" class="mega-trigger" aria-expanded="false" aria-controls="mega-menu">کشف منو <span>⌄</span></button><a href="story.html">داستان نارنج</a><a href="space.html">فضای رستوران</a></nav><a class="atelier-visit" href="contact.html">اطلاعات مراجعه <span>↖</span></a><button class="atelier-toggle" aria-label="باز کردن منو" aria-expanded="false" aria-controls="mobile-menu"><span></span><span></span></button><div class="mega-panel" id="mega-menu" hidden><div class="mega-list"><small>از کجا شروع کنیم؟</small><a href="menu.html?category=rice" data-preview="assets/menu-fesenjan.webp">پلو و خورش <span>۰۱ ↖</span></a><a href="menu.html?category=grill" data-preview="assets/menu-kebab.webp">از آتش تا سفره <span>۰۲ ↖</span></a><a href="menu.html?category=starter" data-preview="assets/narenj-hero.webp">پیش‌غذا و همراهان <span>۰۳ ↖</span></a><a href="menu.html?category=drink" data-preview="assets/narenj-interior.webp">نوشیدنی‌ها <span>۰۴ ↖</span></a></div><a class="mega-photo" href="menu.html"><img src="assets/menu-fesenjan.webp" alt="پیشنهادهای منوی نارنج"><span>آشنایی با طعم‌های ایرانی ↖</span></a><div class="mega-editorial"><span>پیشنهاد آشپزخانه</span><h2>خورش فسنجان</h2><p>گردو و رب انار، کنار برنج زعفرانی.</p><a href="menu.html">مشاهده همه غذاها ←</a></div></div></header><div class="mobile-panel" id="mobile-menu" hidden><span class="mobile-overline">نارنج / هنر میزبانی</span><nav aria-label="منوی موبایل"><a href="index.html"><small>۰۱</small> خانه ↖</a><details><summary><small>۰۲</small> منوی غذا <span>＋</span></summary><div><a href="menu.html">همه غذاها</a><a href="menu.html?category=rice">پلو و خورش</a><a href="menu.html?category=grill">کباب</a><a href="menu.html?category=starter">پیش‌غذا</a><a href="menu.html?category=drink">نوشیدنی</a></div></details><a href="story.html"><small>۰۳</small> داستان نارنج ↖</a><a href="space.html"><small>۰۴</small> فضای رستوران ↖</a><a href="contact.html"><small>۰۵</small> ارتباط با ما ↖</a></nav><div class="mobile-panel-bottom"><img src="assets/menu-kebab.webp" alt="سفره نارنج"><p>یک میز، هزار روایت.<a href="contact.html">برای دیدار بعدی ↖</a></p></div></div>
 
   <main id="main">
-    <section class="sofre"><div class="sofre-copy"><p class="sofre-brand">نارنج <i></i> آشپزخانهٔ ایرانی</p><h1>سرِ سفرهٔ<br><em>نارنج</em> بنشینید.</h1><p>مرغِ برشته، برنج زعفرانی و زرشک ترش؛ سفره را با یکی از آشناترین طعم‌های ایرانی شروع کنید.</p><a class="sofre-button" href="menu.html#menu-catalog">ببینیم چی داریم؟ ←</a></div><figure><img src="assets/narenj-hero.webp" alt="زرشک‌پلو با مرغ و برنج زعفرانی" fetchpriority="high"><figcaption><span>از آشپزخانهٔ نارنج</span><strong>زرشک‌پلو با مرغ</strong></figcaption></figure></section>
+    <section class="tasting" aria-label="سفرهٔ نارنج" data-flavour="saffron">
+  <div class="tasting-scene" aria-hidden="true">
+    <img class="selected" src="assets/narenj-hero.webp" alt="" fetchpriority="high">
+    <img src="assets/menu-fesenjan.webp" alt="" decoding="async">
+    <img src="assets/menu-kebab.webp" alt="" decoding="async">
+  </div>
+  <div class="tasting-layout">
+    <div class="tasting-intro"><span class="kitchen-label">از آشپزخانهٔ نارنج</span><h1>سفره‌ای به <br>رنگِ <em id="flavour">زعفران</em></h1>
+    <div class="tasting-notes" aria-live="polite"><h2>زرشک‌پلو با مرغ</h2><p>زرشک ترش روی پلوی زعفرانی، کنار مرغی که آرام برشته شده.</p></div>
+    <a class="tasting-link" href="menu.html#zereshk">دیدن غذا در منو <span>←</span></a></div>
+    <div class="dish-picker" role="group" aria-label="انتخاب سفره">
+      <button aria-pressed="true" data-choice="0"><img src="assets/narenj-hero.webp" alt=""><span>زعفران</span></button>
+      <button aria-pressed="false" data-choice="1"><img src="assets/menu-fesenjan.webp" alt=""><span>انار</span></button>
+      <button aria-pressed="false" data-choice="2"><img src="assets/menu-kebab.webp" alt=""><span>آتش</span></button>
+    </div>
+  </div>
+</section>
 
 
 
