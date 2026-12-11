@@ -17,51 +17,34 @@
   <link rel="preconnect" href="https://images.unsplash.com" crossorigin>
   <link rel="preconnect" href="https://images.pexels.com" crossorigin>
   <link rel="preload" href="assets/fonts/vazirmatn-variable.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&amp;fit=crop&amp;w=2200&amp;q=85" as="image" fetchpriority="high">
+  <link rel="preload" href="assets/narenj-hero.webp" as="image" fetchpriority="high">
   <link rel="stylesheet" href="home.css?v=1">
   <script src="site-config.js?v=1" defer></script>
   <script src="home.js?v=2" defer></script>
   <script src="inner.js?v=1" defer></script>
-</head>
+<link rel="stylesheet" href="atelier.css?v=1"><script src="atelier.js?v=1" defer></script></head>
 <body>
   <a class="skip-link" href="#main">رفتن به محتوای اصلی</a>
   <div class="reading-progress" aria-hidden="true"></div>
-  <header class="site-header" id="site-header">
-    <div class="header-inner">
-      <a class="brand" href="index.html" aria-label="نارنج، صفحه اصلی">
-        <span class="brand-icon" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none"><circle cx="24" cy="25" r="15.5" stroke="currentColor" stroke-width="1.2"/><path d="M24 9c1.5-5.8 5.6-7.5 11.2-6.8-1.3 5.2-4.8 8.5-10.8 8.8M24 10c-1.4-4.3-4.5-6.6-9-7 0 4.6 2.6 7.5 8.5 8.2M17 27c4.4-5.3 9.5-5.2 14 0M17.5 32c4-3.6 8.8-3.6 13 0" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg></span>
-        <span class="brand-type"><strong>نارنج</strong><small>رستوران نارنج</small></span>
-      </a>
-      <nav class="main-nav" id="primary-nav" aria-label="ناوبری اصلی">
-        <a class="nav-current" href="index.html" aria-current="page">خانه</a>
-        <a href="menu.html">منوی غذا</a>
-        <a href="story.html">داستان ما</a>
-        <a href="space.html">فضای رستوران</a>
-        <a href="contact.html">ارتباط با ما</a>
-        <a class="mobile-nav-link" href="menu.html">کشف منو <span aria-hidden="true">↖</span></a>
-      </nav>
-      <a class="header-link" href="menu.html"><span>کشف منوی نارنج</span><span class="arrow-circle" aria-hidden="true">↖</span></a>
-      <button class="menu-toggle" type="button" aria-label="باز کردن منو" aria-controls="primary-nav" aria-expanded="false"><span></span><span></span></button>
-    </div>
-  </header>
+  <header class="atelier-header" id="site-header"><a class="atelier-brand" href="index.html"><img src="assets/favicon.svg" alt="" width="40" height="40"><span>نارنج<small>سفره ایرانی، نگاهی تازه</small></span></a><nav class="atelier-nav" aria-label="ناوبری اصلی"><a href="index.html">خانه</a><button type="button" class="mega-trigger" aria-expanded="false" aria-controls="mega-menu">کشف منو <span>⌄</span></button><a href="story.html">داستان نارنج</a><a href="space.html">فضای رستوران</a></nav><a class="atelier-visit" href="contact.html">برای یک دیدار <span>↖</span></a><button class="atelier-toggle" aria-label="باز کردن منو" aria-expanded="false" aria-controls="mobile-menu"><span></span><span></span></button><div class="mega-panel" id="mega-menu" hidden><div class="mega-list"><small>از کجا شروع کنیم؟</small><a href="menu.html?category=rice" data-preview="assets/menu-fesenjan.webp">پلو و خورش <span>۰۱ ↖</span></a><a href="menu.html?category=grill" data-preview="assets/menu-kebab.webp">از آتش تا سفره <span>۰۲ ↖</span></a><a href="menu.html?category=starter" data-preview="assets/narenj-hero.webp">پیش‌غذا و همراهان <span>۰۳ ↖</span></a><a href="menu.html?category=drink" data-preview="assets/narenj-interior.webp">نوشیدنی‌ها <span>۰۴ ↖</span></a></div><a class="mega-photo" href="menu.html"><img src="assets/menu-fesenjan.webp" alt="پیشنهادهای منوی نارنج"><span>آشنایی با طعم‌های ایرانی ↖</span></a><div class="mega-editorial"><span>پیشنهاد سرآشپز / ۰۱</span><h2>طعم‌هایی که<br>به یاد می‌مانند.</h2><p>از عطر زعفران تا طعم انار؛ سفره‌ای برای سلیقه‌های آشنا.</p><a href="menu.html">مشاهده همه غذاها ↖</a></div></div></header><div class="mobile-panel" id="mobile-menu" hidden><span class="mobile-overline">نارنج / هنر میزبانی</span><nav aria-label="منوی موبایل"><a href="index.html"><small>۰۱</small> خانه ↖</a><details><summary><small>۰۲</small> منوی غذا <span>＋</span></summary><div><a href="menu.html">همه غذاها</a><a href="menu.html?category=rice">پلو و خورش</a><a href="menu.html?category=grill">کباب</a><a href="menu.html?category=starter">پیش‌غذا</a><a href="menu.html?category=drink">نوشیدنی</a></div></details><a href="story.html"><small>۰۳</small> داستان نارنج ↖</a><a href="space.html"><small>۰۴</small> فضای رستوران ↖</a><a href="contact.html"><small>۰۵</small> ارتباط با ما ↖</a></nav><div class="mobile-panel-bottom"><img src="assets/menu-kebab.webp" alt="سفره نارنج"><p>یک میز، هزار روایت.<a href="contact.html">برای دیدار بعدی ↖</a></p></div></div>
 
   <main id="main">
     <section class="hero" aria-labelledby="hero-title">
       <div class="hero-visual" data-parallax>
-        <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&amp;fit=crop&amp;w=2200&amp;q=85" width="2200" height="1467" fetchpriority="high" alt="فضای گرم رستورانی با میزهای چیده‌شده و نورپردازی سینمایی؛ تصویر نمایشی">
+        <img src="assets/narenj-hero.webp" width="2200" height="1467" fetchpriority="high" alt="فضای گرم رستورانی با میزهای چیده‌شده و نورپردازی سینمایی؛ تصویر نمایشی">
       </div>
       <div class="hero-veil"></div>
       <div class="hero-inner shell">
         <div class="hero-copy">
           <div class="eyebrow light"><span class="line"></span><span>روایتی تازه از سفره ایرانی</span><span class="eyebrow-dot">✳</span></div>
-          <h1 id="hero-title"><span>طعم،</span><span>وقتی به <em>خاطره</em></span><span>تبدیل می‌شود.</span></h1>
+          <h1 id="hero-title"><span>اینجا، طعم</span><span><em>قصه می‌گوید.</em></span></h1>
           <p class="hero-desc">از عطر زعفران تا گرمای یک دورهمی؛ نارنج روایتِ لحظه‌هایی‌ست که دور یک سفره شکل می‌گیرند.</p>
           <div class="hero-actions">
-            <a class="action action-fill" href="menu.html"><span>سفری در منوی نارنج</span><span aria-hidden="true">↖</span></a>
+            <a class="action action-fill" href="menu.html"><span>کشف منوی نارنج</span><span aria-hidden="true">↖</span></a>
             <a class="action action-ghost" href="story.html"><span>داستان نارنج</span><span aria-hidden="true">↙</span></a>
           </div>
         </div>
-        <div class="hero-side" aria-hidden="true"><span>هنر سفره ایرانی</span><span class="hero-side-line"></span><span>۰۱ — ۰۵</span></div>
+        <div class="hero-seal" aria-hidden="true">دست‌پختِ آشنا<span>✳</span>میزبانیِ نارنج</div><div class="hero-side" aria-hidden="true"><span>هنر سفره ایرانی</span><span class="hero-side-line"></span><span>۰۱ — ۰۵</span></div>
       </div>
       <div class="hero-base shell">
         <a href="#philosophy" class="scroll-hint"><span class="scroll-track" aria-hidden="true"><i></i></span><span>برای کشف بیشتر، پایین بروید</span></a>
@@ -106,21 +89,21 @@
         </div>
         <div class="dish-gallery">
           <article class="dish dish-one" data-reveal>
-            <a class="dish-photo photo-frame" href="menu.html" aria-label="مشاهده منو، زرشک‌پلو با مرغ">
+            <a class="dish-photo photo-frame" href="menu.html#menu-catalog" aria-label="مشاهده منو، زرشک‌پلو با مرغ">
               <img src="assets/narenj-hero.webp" width="1400" height="788" loading="lazy" decoding="async" alt="زرشک‌پلو با مرغ برشته و برنج زعفرانی؛ تصویر نمونه غذا">
               <span class="dish-image-number">۰۱</span><span class="dish-view" aria-hidden="true">↖</span>
             </a>
             <div class="dish-info"><span>پیشنهاد سفره</span><h3>زرشک‌پلو با مرغ</h3><p>رنگِ زرشک، عطرِ زعفران و طعمی آشنا.</p></div>
           </article>
           <article class="dish dish-two" data-reveal>
-            <a class="dish-photo photo-frame" href="menu.html" aria-label="مشاهده منو، خورش فسنجان">
+            <a class="dish-photo photo-frame" href="menu.html#menu-catalog" aria-label="مشاهده منو، خورش فسنجان">
               <img src="assets/menu-fesenjan.webp" width="1200" height="1200" loading="lazy" decoding="async" alt="خورش فسنجان با انار و برنج؛ تصویر نمونه غذا">
               <span class="dish-image-number">۰۲</span><span class="dish-view" aria-hidden="true">↖</span>
             </a>
             <div class="dish-info"><span>طعم جاافتاده</span><h3>خورش فسنجان</h3><p>قصه‌ای آرام از گردو، انار و صبر.</p></div>
           </article>
           <article class="dish dish-three" data-reveal>
-            <a class="dish-photo photo-frame" href="menu.html" aria-label="مشاهده منو، کباب زعفرانی">
+            <a class="dish-photo photo-frame" href="menu.html#menu-catalog" aria-label="مشاهده منو، کباب زعفرانی">
               <img src="assets/menu-kebab.webp" width="1200" height="1200" loading="lazy" decoding="async" alt="کباب زعفرانی با برنج و گوجه کبابی؛ تصویر نمونه غذا">
               <span class="dish-image-number">۰۳</span><span class="dish-view" aria-hidden="true">↖</span>
             </a>
@@ -181,15 +164,6 @@
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="shell">
-      <div class="footer-main">
-        <div class="footer-brand"><a href="index.html" aria-label="بازگشت به خانه">نارنج<span>✳</span></a><p>طعم آشنا، روایتی تازه.</p><small>رستوران نارنج — سفره ایرانی</small></div>
-        <div class="footer-nav"><h2>کشف نارنج</h2><a href="menu.html">منوی غذا</a><a href="story.html">داستان نارنج</a><a href="space.html">فضای رستوران</a><a href="contact.html">تماس با ما</a></div>
-        <div class="footer-note"><h2>اطلاعات مراجعه</h2><p data-config-address>نشانی دقیق پس از دریافت اطلاعات رستوران ثبت می‌شود</p><p data-config-phone>شماره تماس پس از دریافت اطلاعات رستوران ثبت می‌شود</p><p data-config-hours>ساعت پذیرایی پس از دریافت برنامه رسمی ثبت می‌شود</p><a href="contact.html">راه‌های ارتباط با نارنج <span aria-hidden="true">↖</span></a></div>
-      </div>
-      <div class="footer-bottom"><span>© <time data-year>۲۰۲۶</time> نارنج. تمامی حقوق محفوظ است.</span><span>طراحی و سئو سایت توسط: مهدی توکلی</span><a href="#main">بازگشت به بالا ↑</a></div>
-    </div>
-  </footer>
+  <footer class="atelier-footer"><div class="footer-invitation"><span>دیدار بعدی / نارنج</span><a href="contact.html">قرارمان،<br><em>دور یک سفره.</em><b aria-hidden="true">↖</b></a></div><div class="atelier-footer-grid"><div class="atelier-footer-brand"><a href="index.html">نارنج <span>✳</span></a><p>طعم آشنا، روایتی تازه.<br>از سفره ایرانی تا لذت کنار هم بودن.</p></div><details open class="footer-disclosure"><summary>کشف نارنج</summary><nav aria-label="پیوندهای فوتر"><a href="menu.html">منوی غذا ↖</a><a href="story.html">داستان ما ↖</a><a href="space.html">فضای رستوران ↖</a><a href="contact.html">ارتباط با نارنج ↖</a></nav></details><div class="footer-editorial"><span>هنر کنار هم بودن</span><p>برای آشنایی با حال‌وهوای نارنج،<br>از اینجا شروع کنید.</p><div><a href="space.html">تماشای فضا ↖</a><a href="contact.html">اطلاعات مراجعه ↖</a></div></div></div><div class="atelier-footer-base"><span>© <time data-year>۲۰۲۶</time> نارنج</span><span>طراحی سایت: مهدی توکلی</span><a href="#main">بازگشت به بالا ↑</a></div><p class="demo-caption">نمونه‌کار طراحی سایت رستوران؛ تصاویر و منو نمایشی هستند.</p></footer>
 </body>
 </html>
